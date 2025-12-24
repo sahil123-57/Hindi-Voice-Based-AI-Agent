@@ -1,0 +1,30 @@
+scheme_name,min_age,max_age,max_income,gender,state
+PM Kisan Samman Nidhi,18,60,200000,Any,All
+Pradhan Mantri Jan Dhan Yojana,18,100,99999999,Any,All
+Ayushman Bharat Yojana,0,100,500000,Any,All
+Ujjwala Yojana,18,60,250000,Female,All
+Ladli Laxmi Yojana,0,18,300000,Female,All
+Sukanya Samriddhi Yojana,0,10,99999999,Female,All
+National Pension Scheme,18,65,99999999,Any,All
+Atal Pension Yojana,18,40,150000,Any,All
+Senior Citizen Pension Scheme,60,100,300000,Any,All
+Old Age Pension Scheme,60,100,150000,Any,All
+Widow Pension Scheme,18,100,200000,Female,All
+Disability Pension Scheme,18,100,200000,Any,All
+National Scholarship Scheme,15,25,400000,Any,All
+Post Matric Scholarship,16,30,450000,Any,All
+Skill India Mission,18,35,99999999,Any,All
+Pradhan Mantri Mudra Yojana,18,60,800000,Any,All
+Stand Up India Scheme,18,65,1000000,Any,All
+PM Awas Yojana (Urban),18,100,600000,Any,All
+PM Awas Yojana (Rural),18,100,300000,Any,All
+National Food Security Act,0,100,250000,Any,All
+Mahatma Gandhi NREGA,18,60,200000,Any,All
+Kanya Sumangala Yojana,0,18,300000,Female,UttarPradesh
+Mukhyamantri Ladli Behna Yojana,21,60,250000,Female,MadhyaPradesh
+Rajiv Gandhi Gramin LPG Yojana,18,60,250000,Female,All
+Mukhyamantri Yuva Swarozgar Yojana,18,35,300000,Any,MadhyaPradesh
+Telangana Aasara Pension,57,100,150000,Any,Telangana
+Maharashtra Majhi Ladki Bahin Yojana,21,60,250000,Female,Maharashtra
+Tamil Nadu Free Education Scheme,6,25,400000,Any,TamilNadu
+West Bengal Kanyashree Scheme,13,18,300000,Female,WestBengal
